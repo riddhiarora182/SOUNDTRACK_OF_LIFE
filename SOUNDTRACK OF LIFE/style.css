@@ -1,0 +1,378 @@
+body {
+  background: #fbf8f2;
+  color: #403a35;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.site-navbar {
+  background: #fffdf9;
+  border-bottom: 1px solid #e4ddd4;
+}
+
+.site-brand {
+  color: #76594d;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.35rem;
+}
+
+.site-brand:hover {
+  color: #76594d;
+}
+
+.brand-note {
+  color: #c98e82;
+}
+
+.site-navbar .nav-link {
+  color: #625a54;
+  font-size: 0.94rem;
+}
+
+.site-navbar .nav-link:hover,
+.site-navbar .nav-link.active {
+  color: #76594d;
+}
+
+.site-main {
+  min-height: calc(100vh - 145px);
+  padding: 2rem 0 3rem;
+}
+
+.hero-panel {
+  background: #f3eee7;
+  border-radius: 0.65rem;
+  padding: clamp(1.5rem, 4vw, 3rem);
+}
+
+.eyebrow {
+  color: #8a756a;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.display-title {
+  color: #59483f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.1rem, 4.5vw, 3.4rem);
+  font-weight: 400;
+  line-height: 1.12;
+}
+
+.lead-copy {
+  color: #716861;
+  max-width: 34rem;
+}
+
+.btn-brand {
+  background: #76594d;
+  border-color: #76594d;
+  color: white;
+}
+
+.btn-brand:hover {
+  background: #60483e;
+  border-color: #60483e;
+  color: white;
+}
+
+.page-intro h1,
+.section-heading h2 {
+  color: #59483f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+}
+
+.page-intro h1 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+.page-intro p:not(.eyebrow) {
+  color: #716861;
+}
+
+.section-heading h2 {
+  font-size: 1.7rem;
+}
+
+.text-link,
+.song-label {
+  color: #76594d;
+  text-decoration: none;
+}
+
+.text-link:hover {
+  color: #513d34;
+  text-decoration: underline;
+}
+
+.photo-placeholder {
+  align-items: center;
+  background: linear-gradient(145deg, #e0d9cb, #c6cdbc 58%, #d8c7ad);
+  border-radius: 0.4rem;
+  color: #5f574f;
+  display: flex;
+  justify-content: center;
+  min-height: 10rem;
+  position: relative;
+  text-align: center;
+  overflow: hidden;
+}
+
+.photo-placeholder > span {
+  background: #fffdf9d9;
+  border-radius: 0.25rem;
+  font-size: 0.78rem;
+  padding: 0.35rem 0.6rem;
+  position: relative;
+  z-index: 1;
+}
+
+.photo-hero {
+  min-height: 18rem;
+}
+
+.photo-trip {
+  background: linear-gradient(140deg, #d6ddcf, #c8c3aa 52%, #e5d2af);
+}
+
+.photo-friends {
+  background: linear-gradient(140deg, #ecdcd6, #c9b8a8 52%, #e1d7c6);
+}
+
+.photo-morning {
+  background: linear-gradient(140deg, #dedbe7, #c8d0c1 52%, #ead5b0);
+}
+
+.photo-home {
+  background: linear-gradient(140deg, #e8ddca, #c9c8b7 52%, #ded1c1);
+}
+
+.photo-about {
+  min-height: 19rem;
+}
+
+.memory-card {
+  border-color: #e4ddd4;
+}
+
+.memory-card .card-body {
+  padding: 1rem;
+}
+
+.memory-card .card-title {
+  color: #50453e;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.25rem;
+}
+
+.memory-card .card-text {
+  color: #716861;
+  font-size: 0.92rem;
+}
+
+.date-label {
+  color: #8a7d73;
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.35rem;
+}
+
+.song-label {
+  font-size: 0.82rem;
+}
+
+.category-card {
+  border-radius: 0.5rem;
+  color: #403a35;
+  display: block;
+  height: 100%;
+  padding: 1.4rem;
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.category-card:hover {
+  box-shadow: 0 0.3rem 1rem #463a3215;
+  color: #403a35;
+  transform: translateY(-2px);
+}
+
+.category-card h2 {
+  color: #51453d;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.7rem;
+  margin: 1.25rem 0 0.35rem;
+}
+
+.category-card p {
+  color: #675e57;
+}
+
+.category-count {
+  color: #6e625a;
+  font-size: 0.78rem;
+}
+
+.category-rose {
+  background: #f3e5e0;
+}
+
+.category-sage {
+  background: #e4e9df;
+}
+
+.category-lavender {
+  background: #e9e5ef;
+}
+
+.category-sand {
+  background: #efe6d7;
+}
+
+.song-list {
+  border-color: #e4ddd4;
+}
+
+.song-row {
+  align-items: center;
+  background: #fffdf9;
+  border-color: #e4ddd4;
+  display: flex;
+  gap: 1rem;
+  padding: 0.85rem 1rem;
+}
+
+.album-art {
+  align-items: center;
+  border-radius: 0.25rem;
+  color: #51473f;
+  display: flex;
+  flex: 0 0 3.4rem;
+  font-family: Georgia, "Times New Roman", serif;
+  height: 3.4rem;
+  justify-content: center;
+}
+
+.art-sage {
+  background: #e4e9df;
+}
+
+.art-rose {
+  background: #f3e5e0;
+}
+
+.art-lavender {
+  background: #e9e5ef;
+}
+
+.art-sand {
+  background: #efe6d7;
+}
+
+.song-main {
+  min-width: 10rem;
+}
+
+.song-main h2 {
+  color: #51453d;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.song-main p {
+  color: #716861;
+  font-size: 0.85rem;
+  margin: 0.15rem 0 0;
+}
+
+.song-memory {
+  color: #716861;
+  font-size: 0.86rem;
+  margin: 0 0 0 auto;
+}
+
+.play-mark {
+  border: 1px solid #d8cec5;
+  border-radius: 50%;
+  color: #76594d;
+  font-size: 0.65rem;
+  height: 2rem;
+  line-height: 1.85rem;
+  text-align: center;
+  width: 2rem;
+}
+
+.note-box,
+.form-panel {
+  background: #fffdf9;
+  border: 1px solid #e4ddd4;
+  border-radius: 0.5rem;
+  padding: 1.4rem;
+}
+
+.note-box h2,
+.project-details h2,
+.about-copy h2 {
+  color: #59483f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+.note-box p,
+.about-copy p {
+  color: #716861;
+  line-height: 1.7;
+}
+
+.form-panel .form-label {
+  color: #5d534c;
+  font-size: 0.9rem;
+}
+
+.form-panel .form-control,
+.form-panel .form-select {
+  border-color: #dcd4cb;
+}
+
+.form-panel .form-control:focus,
+.form-panel .form-select:focus {
+  border-color: #bd9b8f;
+  box-shadow: 0 0 0 0.2rem #c98e8225;
+}
+
+.project-details {
+  border-top: 1px solid #e4ddd4;
+  padding-top: 1.25rem;
+}
+
+.site-footer {
+  background: #fffdf9;
+  border-top: 1px solid #e4ddd4;
+  color: #786f68;
+  font-size: 0.82rem;
+  padding: 1.1rem 0;
+}
+
+@media (max-width: 576px) {
+  .song-row {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .song-memory {
+    margin-left: 4.4rem;
+    width: calc(100% - 4.4rem);
+  }
+}
+
+.photo-placeholder img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+}
